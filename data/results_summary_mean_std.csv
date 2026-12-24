@@ -1,6 +1,4 @@
-,,,acc,acc,auc,auc
-,,,mean,std,mean,std
-hospital_id,hospital,model,,,,
+hospital_id,hospital,model,acc_mean,acc_std,auc_mean,auc_std
 Hospital A,Cleveland,central,0.81,0.06,0.88,0.043
 Hospital A,Cleveland,local,0.797,0.06,0.879,0.035
 Hospital B,Hungary,central,0.827,0.049,0.891,0.055
