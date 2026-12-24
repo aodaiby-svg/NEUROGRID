@@ -1,7 +1,0 @@
-round,hospital,loss,accuracy,auc
-1,KFSH,0.45,0.8,0.87
-1,KAMC,0.48,0.78,0.85
-1,KSUMC,0.5,0.76,0.83
-2,KFSH,0.42,0.82,0.89
-2,KAMC,0.47,0.79,0.86
-2,KSUMC,0.51,0.75,0.82
