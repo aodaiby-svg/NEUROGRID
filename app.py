@@ -26,7 +26,7 @@ st.line_chart(data.pivot(index="round", columns="hospital", values="auc"))
 for name in names:
     if data[data["hospital"] == name].iloc[-1]["status"] == "Offline":
         st.error(f"{name} is offline")
-        st.subheader("Model comparison (mean of 3 hospitals, 5 seeds)")
+st.subheader("Model comparison (mean of 3 hospitals, 5 seeds)")
 st.table(pd.DataFrame({
     "Model": ["Local only", "Centralized"],
     "Accuracy": ["0.786 ± 0.025", "0.799 ± 0.012"],
