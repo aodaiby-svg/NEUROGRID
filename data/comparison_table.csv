@@ -1,0 +1,10 @@
+hospital_id,hospital,setting,acc_mean,acc_std,auc_mean,auc_std
+Hospital A,Cleveland,local,0.797,0.060,0.879,0.035
+Hospital A,Cleveland,federated,,,,
+Hospital A,Cleveland,centralized,0.810,0.060,0.880,0.043
+Hospital B,Hungary,local,0.807,0.062,0.873,0.061
+Hospital B,Hungary,federated,,,,
+Hospital B,Hungary,centralized,0.827,0.049,0.891,0.055
+Hospital C,LongBeachVA,local,0.755,0.021,0.635,0.105
+Hospital C,LongBeachVA,federated,,,,
+Hospital C,LongBeachVA,centralized,0.760,0.052,0.698,0.100
