@@ -1,0 +1,19 @@
+hospital_id,hospital,scope,model,acc_mean,acc_std,auc_mean,auc_std
+Hospital A,Cleveland,central,default,0.81,0.06,0.88,0.043
+Hospital A,Cleveland,central,rf,0.797,0.077,0.89,0.059
+Hospital A,Cleveland,central,tuned,0.823,0.055,0.885,0.038
+Hospital A,Cleveland,local,default,0.797,0.06,0.879,0.035
+Hospital A,Cleveland,local,rf,0.81,0.044,0.886,0.038
+Hospital A,Cleveland,local,tuned,0.807,0.067,0.88,0.035
+Hospital B,Hungary,central,default,0.827,0.049,0.891,0.055
+Hospital B,Hungary,central,rf,0.817,0.04,0.877,0.046
+Hospital B,Hungary,central,tuned,0.827,0.044,0.889,0.056
+Hospital B,Hungary,local,default,0.807,0.062,0.873,0.061
+Hospital B,Hungary,local,rf,0.803,0.041,0.873,0.056
+Hospital B,Hungary,local,tuned,0.81,0.039,0.889,0.06
+Hospital C,LongBeachVA,central,default,0.76,0.052,0.698,0.1
+Hospital C,LongBeachVA,central,rf,0.745,0.048,0.684,0.11
+Hospital C,LongBeachVA,central,tuned,0.75,0.05,0.705,0.095
+Hospital C,LongBeachVA,local,default,0.755,0.021,0.635,0.105
+Hospital C,LongBeachVA,local,rf,0.77,0.041,0.649,0.097
+Hospital C,LongBeachVA,local,tuned,0.75,0.018,0.635,0.091
