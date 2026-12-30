@@ -1,0 +1,10 @@
+round,hospital,accuracy,auc,loss,status
+1,Hospital B,0.864,0.947,0.322,Online
+1,Hospital C,0.775,0.703,0.484,Online
+1,Hospital A,0.82,0.93,0.365,Online
+2,Hospital B,0.136,0.053,1.864,Online
+2,Hospital C,0.775,0.703,0.484,Online
+2,Hospital A,0.82,0.93,0.365,Online
+3,Hospital B,0.407,0.407,0.732,Online
+3,Hospital C,0.35,0.352,0.831,Online
+3,Hospital A,0.443,0.546,0.752,Online
